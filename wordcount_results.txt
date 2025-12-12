@@ -1,0 +1,2 @@
+The word 'hi' was found 8 times in this file: cheeseshop_sketch.txt
+The word '' was found 4965 times in this file: cheeseshop_sketch.txt
